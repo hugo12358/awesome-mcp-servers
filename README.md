@@ -430,6 +430,7 @@ Payments, market data, and finance tools.
 - LongPort OpenAPI (⭐) — https://github.com/longportapp/openapi/tree/main/mcp
 - x402engine-mcp (50+ pay-per-call APIs for AI agents via HTTP 402 micropayments) — https://github.com/agentc22/x402engine-mcp
 - awesome-x402 (curated directory of x402 payment protocol MCP servers and tools) — https://github.com/xpaysh/awesome-x402
+- KovaTools Studio (Zero-retention Remote MCP server & MIT stdio bridge with 11 tools — 10 free & keyless: EU VAT/VIES, Japan T-number, ECB FX, CBAM/EUDR, WCAG 2.2, NNN lease & 10 local-law compliance packs via `kova_run_advisory`) — https://github.com/hugo12358/kovatools-mcp-server [glama](https://glama.ai/mcp/servers/hugo12358/kovatools-mcp-server)
 
 ---
 
